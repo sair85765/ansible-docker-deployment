@@ -1,0 +1,85 @@
+# Task 1 – Ansible Configuration Management
+
+## Project Overview
+This project uses Ansible to automate Docker installation and Nginx deployment on an AWS EC2 Ubuntu instance.
+
+## Technologies Used
+- AWS EC2
+- Ubuntu Linux
+- Ansible
+- Docker
+- Nginx
+- WSL Ubuntu
+
+## Project Structure
+
+```text
+ansible-docker-deployment/
+│
+├── inventory/
+│   └── hosts.ini
+│
+├── playbooks/
+│   └── docker-deploy.yml
+│
+├── screenshots/
+│
+├── .gitignore
+└── README.md
+```
+
+## Implementation Steps
+
+1. Create an Ubuntu EC2 instance on AWS.
+2. Configure SSH access from WSL Ubuntu.
+3. Install Ansible on the local machine.
+4. Create an inventory file with EC2 connection details.
+5. Verify the connection using the Ansible ping module.
+6. Install Docker using an Ansible playbook.
+7. Pull the Nginx image from Docker Hub.
+8. Run the Nginx container on port 80.
+9. Verify the running container and access the Nginx webpage using the EC2 public IP.
+
+## Commands Used
+
+**Check Ansible connection:**
+
+```bash
+ansible webservers -i inventory/hosts.ini -m ping
+```
+
+**Install Docker collection:**
+
+```bash
+ansible-galaxy collection install community.docker
+```
+
+**Run the playbook:**
+
+```bash
+ansible-playbook -i inventory/hosts.ini playbooks/docker-deploy.yml
+```
+
+**Verify Docker container:**
+
+```bash
+ansible webservers -i inventory/hosts.ini -b -a "docker ps"
+```
+
+## Result
+
+Successfully automated Docker installation and Nginx deployment on AWS EC2 using Ansible. The Nginx webpage is accessible through the EC2 public IP address.
+
+## Screenshots
+
+Implementation screenshots are available in the `screenshots` folder.
+
+## Security
+
+- Private SSH keys are not uploaded to GitHub.
+- AWS credentials are kept outside the repository.
+- Sensitive files are excluded using `.gitignore`.
+
+## Conclusion
+
+This project demonstrates how Ansible automates server configuration and Docker application deployment, reducing manual work and improving consistency.
