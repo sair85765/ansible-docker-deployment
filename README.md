@@ -107,7 +107,8 @@ This project demonstrates how Ansible automates server configuration and Docker 
 ## 5:
 ![image alt](https://github.com/sair85765/ansible-docker-deployment/blob/026ea706d1ca9d699ad272e065c14c6cb66728f8/5.png)
 
-
+## 6:
+![image alt](https://github.com/sair85765/ansible-docker-deployment/blob/a70f7f15a6fe87fc8d87408e978a2ba62a15f9f7/6.png)
 
 
 
