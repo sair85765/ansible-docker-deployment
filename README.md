@@ -83,3 +83,13 @@ Implementation screenshots are available in the `screenshots` folder.
 ## Conclusion
 
 This project demonstrates how Ansible automates server configuration and Docker application deployment, reducing manual work and improving consistency.
+
+
+
+## SCREENSHOTS
+
+![image alt](https://github.com/sair85765/ansible-docker-deployment/blob/ac9a11b6eb59b509eb4a25117e720bb68be87460/1.png)
+
+
+
+
